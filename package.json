@@ -1,0 +1,18 @@
+{
+  "name": "assignment-14-notes-oop",
+  "version": "1.0.0",
+  "description": "TypeScript OOP Assignment 14 - Simple Notes Management System & UML Class Diagram",
+  "type": "module",
+  "main": "dist/main.js",
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "start": "tsc && node dist/main.js",
+    "dev": "npx tsx src/main.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
